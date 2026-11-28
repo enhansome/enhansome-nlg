@@ -186,7 +186,7 @@
             "open_issues": 24,
             "owner": "rodrigopivi",
             "repo": "Chatito",
-            "stars": 890,
+            "stars": 889,
             "topics": [
               "chatbot",
               "chatbots",
@@ -624,11 +624,11 @@
             "id": 155220641,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T23:30:21Z",
-            "open_issues": 1187,
+            "last_commit": "2026-11-28T22:06:13Z",
+            "open_issues": 1211,
             "owner": "huggingface",
             "repo": "transformers",
-            "stars": 169382,
+            "stars": 169323,
             "topics": [
               "audio",
               "deep-learning",
@@ -1204,7 +1204,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T23:32:40.851Z",
+    "last_updated": "2026-11-28T22:09:54.900Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of resources dedicated to Natural Language Generation (NLG)",
